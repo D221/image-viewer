@@ -73,7 +73,7 @@ resvg = "0.50"
 # `CoInitializeEx` lives in `Win32_System_Com`, `GetDIBits`/`GetObjectW` in
 # `Win32_Graphics_Gdi`, and `SHCreateItemFromParsingName` in `Win32_UI_Shell` —
 # the call that reads Explorer's thumbnail cache.
-windows-sys = { version = "0.61", features = [
+windows-sys = { version = "0.101", features = [
     "Win32_Foundation",
     "Win32_Graphics_Gdi",
     "Win32_Security",
