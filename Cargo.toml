@@ -39,7 +39,7 @@ turbojpeg = "1"
 trash = "5"
 open = "5"
 jxl-oxide = { version = "0.12", features = ["image"] }
-heic = { version = "0.1.6", features = ["av1", "parallel"] }
+heic = { version = "0.2.1", features = ["av1", "parallel"] }
 # Multi-page TIFF. `image` 0.25 wraps this crate but exposes no way to reach page
 # 2 - `TiffDecoder` implements only `ImageDecoder`, whose `read_image` consumes
 # the decoder, and it is not an `AnimationDecoder`. So depending on it directly is
